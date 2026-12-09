@@ -1,0 +1,20 @@
+{
+  "name": "Reloj de ajedrez",
+  "short_name": "Reloj",
+  "description": "Reloj de ajedrez para casa: incremento, retardo simple y Bronstein, control por periodos FIDE, handicap y estadisticas jugada a jugada.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a1120",
+  "theme_color": "#0a1120",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
